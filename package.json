@@ -1,0 +1,16 @@
+{
+  "name": "ttkrz-v2-matchmaking-bot",
+  "version": "1.0.0",
+  "description": "Discord faction matchmaking bot for Railway using discord.js v14.",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "engines": {
+    "node": ">=18.17.0"
+  },
+  "dependencies": {
+    "discord.js": "14.14.1",
+    "dotenv": "^16.4.5"
+  }
+}
